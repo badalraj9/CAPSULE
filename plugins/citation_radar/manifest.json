@@ -1,0 +1,19 @@
+{
+  "plugin_id": "citation_radar",
+  "plugin_name": "Citation Impact Radar",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Analytics for citations.",
+  "capabilities": {
+    "provides": ["radar.analyze"],
+    "consumes": []
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.RadarPlugin"
+}

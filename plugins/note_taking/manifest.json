@@ -1,0 +1,19 @@
+{
+  "plugin_id": "note_taking",
+  "plugin_name": "Note Taking",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Create and manage notes linked to documents.",
+  "capabilities": {
+    "provides": ["notes.create", "notes.list", "notes.delete"],
+    "consumes": ["pdf.opened", "pdf.closed"]
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.NoteTakingPlugin"
+}

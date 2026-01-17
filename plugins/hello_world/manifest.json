@@ -1,0 +1,19 @@
+{
+  "plugin_id": "hello_world",
+  "plugin_name": "Hello World",
+  "version": "1.0.0",
+  "author": "CAPSULE Team",
+  "description": "A simple plugin to verify the core system.",
+  "capabilities": {
+    "provides": ["test.greet"],
+    "consumes": []
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "permissions": []
+  },
+  "entry_point": "plugin.HelloWorldPlugin"
+}

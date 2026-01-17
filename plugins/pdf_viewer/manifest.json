@@ -1,0 +1,19 @@
+{
+  "plugin_id": "pdf_viewer",
+  "plugin_name": "PDF Viewer",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Reads and renders PDF documents.",
+  "capabilities": {
+    "provides": ["pdf.view", "pdf.render"],
+    "consumes": ["file.read"]
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 50,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": ["pymupdf"]
+  },
+  "entry_point": "plugin.PDFViewerPlugin"
+}

@@ -1,0 +1,19 @@
+{
+  "plugin_id": "citation_manager",
+  "plugin_name": "Citation Manager",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Manage citations.",
+  "capabilities": {
+    "provides": ["citations.add", "citations.list"],
+    "consumes": []
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.CitationPlugin"
+}

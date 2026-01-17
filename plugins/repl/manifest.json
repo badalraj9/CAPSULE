@@ -1,0 +1,19 @@
+{
+  "plugin_id": "repl",
+  "plugin_name": "Interactive REPL",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Debug and inspect system state.",
+  "capabilities": {
+    "provides": ["repl.eval"],
+    "consumes": []
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.ReplPlugin"
+}

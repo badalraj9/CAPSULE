@@ -1,0 +1,19 @@
+{
+  "plugin_id": "knowledge_graph",
+  "plugin_name": "Local Knowledge Graph",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Stores and queries relationships between entities.",
+  "capabilities": {
+    "provides": ["graph.add_node", "graph.add_edge", "graph.query"],
+    "consumes": ["pdf.opened", "notes.created"]
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 20,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.GraphPlugin"
+}

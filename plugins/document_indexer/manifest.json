@@ -1,0 +1,19 @@
+{
+  "plugin_id": "document_indexer",
+  "plugin_name": "Document Indexer",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Full-text search indexer for documents.",
+  "capabilities": {
+    "provides": ["indexer.index", "indexer.search"],
+    "consumes": ["pdf.text_extracted"]
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 50,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.IndexerPlugin"
+}

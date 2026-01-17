@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+psutil
+pytest
+pytest-asyncio
+aiosqlite
+httpx
+websockets
+pymupdf
+msgpack

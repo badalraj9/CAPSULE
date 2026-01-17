@@ -1,0 +1,19 @@
+{
+  "plugin_id": "workflow_runner",
+  "plugin_name": "Workflow Runner",
+  "version": "0.1.0",
+  "author": "CAPSULE Team",
+  "description": "Executes sequences of commands.",
+  "capabilities": {
+    "provides": ["workflow.run"],
+    "consumes": []
+  },
+  "requirements": {
+    "system": {
+      "min_ram_mb": 10,
+      "platforms": ["windows", "macos", "linux"]
+    },
+    "dependencies": []
+  },
+  "entry_point": "plugin.WorkflowPlugin"
+}
